@@ -1,0 +1,72 @@
+#spring:
+#  application:
+#    name: api-productos
+#  datasource:
+#    url: jdbc:oracle:thin:@(description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.sa-santiago-1.oraclecloud.com))(connect_data=(service_name=g015d7dfff94f7a_bbddfullstack_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+#    username: ADMIN
+#    password: EstudiantesDuoc_2026
+#    driver-class-name: oracle.jdbc.OracleDriver
+#  jpa:
+#    database-platform: org.hibernate.dialect.OracleDialect
+#    hibernate:
+#      ddl-auto: update
+#    show-sql: true
+#server:
+#  port: 24505
+
+# se resuelven las dudas:
+
+# Etiqueta de mi aplicacion
+# aplication: name: api-loQueSea
+
+# ¿Cómo me conecto a la bbdd?
+# url: la bd está acá, conectate por este camino
+# username:
+# passeword:
+# driver-class-name: oracle.jdbc.OracleDriver
+
+# spring: especifico APLICATION-DATASOURCE-JPA
+# server: especifica PORT
+# por cada 1 ->
+# aplication: -name:
+# datasource: -url: -username: -password: -driver-class-name:
+# jpa: -database-platform: -hibernate: (contiene ddl-auto:) -show-sql:
+# server: -port: >15000 se aconseja sólo por convención
+
+spring:
+  aplication:
+    name: api-productosDecimas
+  datasource:
+    url: jdbc:oracle:thin@((description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.sa-santiago-1.oraclecloud.com))(connect_data=(service_name=g015d7dfff94f7a_dknpra6r9m108a3b_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+    username: ADMIN
+    password: EstudiantesDuoc_2026
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    database-platform:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 15016 # SÓLO POR BUENAS PRÁCTICAS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
